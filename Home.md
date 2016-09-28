@@ -18,6 +18,6 @@ JAVA
 
 프로젝트 멤버 링크
 ==============
-- 김세훈 : <link>tpgnsdl10.github.io
-- 이민수 : <link>xalstnx.github.io 
-- 황세현 : <link>hsh97erica.github.io
+- 김세훈 : <link>https://tpgnsdl10.github.io
+- 이민수 : <link>https://xalstnx.github.io 
+- 황세현 : <link>https://hsh97erica.github.io
